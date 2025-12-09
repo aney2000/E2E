@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "todo-tk-sqlite"
+version = "0.1.0"
+description = "Todo app - Tkinter + SQLite (learning linting & testing)"
+authors = ["You <you@example.com>"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 88
+select = ["E", "W", "F", "B", "C90"]
+extend-ignore = ["E203"]
+
+[tool.black]
+line-length = 88
+target-version = ['py312']
+
+[tool.isort]
+profile = "black"
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-q"
+testpaths = ["tests"]
